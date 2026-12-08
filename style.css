@@ -1,0 +1,129 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background-image: linear-gradient(45deg, rgba(15, 74, 86, 0.798), rgba(232, 226, 226));
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5rem 1rem;
+}
+
+.heading {
+    font-size: 1.4rem;
+    font-weight: 500;
+    font-family: 'Segoe UI';
+    letter-spacing: 1px;
+    margin-bottom: 0.3rem;
+    margin-left: 0.4rem;
+    color: rgb(243, 137, 7);
+    text-shadow: 1px 1px 2px rgba(94, 81, 27, 0.945);
+}
+
+.model {
+    font-size: 0.8rem;
+    font-family: 'Segoe UI';
+    letter-spacing: 1px;
+    margin-bottom: -1rem;
+    margin-right: 0.2rem;
+    color: rgb(243, 137, 7);
+    text-shadow: 1px 1px 2px rgba(94, 81, 27, 0.945);
+
+}
+
+.heading_container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-block: 0.5rem;
+}
+
+.container {
+    background-color: black;
+    height: auto;
+    width: 100%;
+    max-width: 21rem;
+    border-radius: 1rem;
+    padding: 1rem 1.3rem;
+    border: 4px solid rgb(227, 172, 21);
+    box-shadow: inset 0px 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.container input {
+    width: 100%;
+    height: 6.2rem;
+    border: none;
+    text-align: right;
+    padding: .5rem;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    background-color: rgb(34, 34, 34);
+    color: white;
+    cursor: pointer;
+    outline: none;
+    box-shadow: inset 0px 2px 6px rgba(0, 0, 0, 0.6);
+
+}
+
+.container input::placeholder {
+    color: white;
+}
+
+.btn_container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.85rem;
+    margin: 0.85rem 0;
+
+}
+
+.btn_container button {
+    flex: 1;
+    width: 3.6rem;
+    height: 2.6rem;
+    font-size: 1.2rem;
+    border-radius: 1rem;
+    border: none;
+    cursor: pointer;
+    box-shadow: -5px -5px 10px rgba(0, 0, 0, 0.89) inset;
+}
+
+button:hover {
+    box-shadow: 0px 0px 10px rgba(224, 169, 18, 0.849) inset
+}
+
+.func_btn {
+    background-image: linear-gradient(45deg, #1a3441, #1e454f);
+    color: rgb(255, 187, 0);
+}
+
+@media (max-width: 768px) {
+    .container {
+        max-width: 20rem;
+    }
+
+    .btn_container button {
+        width: 3.2rem;
+        height: 2.4rem;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        max-width: 18rem;
+    }
+
+    .btn_container button {
+        width: 2.8rem;
+        height: 2.2rem;
+        font-size: 0.9rem;
+    }
+}
