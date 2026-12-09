@@ -2,7 +2,7 @@
 
 A simple, responsive calculator built using HTML, CSS, and Vanilla JavaScript. It supports both mouse clicks and keyboard input (`Enter` key) with built-in syntax error handling.
 
-**Live Demo:** Click here to view the app
+**Live Demo:** [Click here to view the app](https://calculator-js-55.vercel.app/)
 
 ## Features
 
